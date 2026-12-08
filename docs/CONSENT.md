@@ -42,7 +42,7 @@ Logging out on the platform itself also terminates the copied session.
 | x/twitter | search summaries, some post text | search depth, profiles, threads | only if required |
 | linkedin | public job listings | job search depth | only if required |
 | bilibili | search, video meta, hot | subtitles (first part) | QR login, you scan |
-| xiaohongshu | note IDs from discover page | note body, loaded comments | QR login, you scan |
+| xiaohongshu | note IDs from discover page | note body, loaded comments | dedicated browser, you log in |
 
 Rows marked "only if required" mean: the dispatcher tries public paths
 first and only invokes the authenticated backend when the task cannot be
